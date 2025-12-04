@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+  </head>
+  <body>
+    <h1>Welcome to Home</h1>
+
+    <!-- displaying variable in ejs -->
+    <h1>Welcome <%= name %> to Home page</h1>
+
+    <!-- Conditional Rendering -->
+    <% if(userId === 34){ %>
+    <h1>User ID: <%= userId %></h1>
+    <% } else if(userId === 20){%>
+    <h1>UserID: <%= userId%></h1>
+    <%} else {%>
+    <h1>UserId is invalid</h1>
+    <%}%>
+    <!-- for loops in ejs -->
+    <% for (let i= 0; i <=20; i++ ){%> <%=i %> <%}%>
+    <!-- for in loop -->
+    <% const data = [1,3,4,5,6,7]%> <% for (d in data ){%>
+    <h3><%= d%></h3>
+    <%}%>
+    <!-- date -->
+    <% const Nowdate = new Date()%> <%= date%>
+  </body>
+</html>
